@@ -136,6 +136,6 @@ Any changes to this Policy will take effect when the updated version is publishe
 
 **Effective Date:** October 2, 2026
 
-**Last Updated:** November 14, 2026
+**Last Updated:** November 28, 2026
 
 </details>

@@ -61,7 +61,7 @@ Unity Technologiesによる情報の取扱いについては、同社の[プラ�
 
 **制定日：** 2026年10月2日
 
-**最終改定日：** 2026年11月14日
+**最終改定日：** 2026年11月28日
 
 </details>
 
@@ -112,9 +112,7 @@ The Apps do not contain advertising systems or behaviorally targeted advertiseme
 
 Some Apps provided by the Developer are developed using Unity, a game engine provided by Unity Technologies.
 
-Due to Unity's functionality, anonymous technical information related to app operation, such as crash reports, device models, and operating system versions, may be transmitted to Unity Technologies.
-
-This information does not include directly identifying information such as users' names or email addresses.
+Due to Unity's functionality, technical information related to app operation, such as crash reports, device models, and operating system versions, may be transmitted to Unity Technologies.
 
 For more information about how Unity Technologies handles information, please refer to its [Privacy Policy](https://unity.com/legal/privacy-policy).
 

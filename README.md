@@ -40,8 +40,7 @@ Google Analytics、Firebase、その他のアクセス解析ツールや追跡�
 
 ### ゲームエンジン（Unity）について
 当開発者の提供する一部アプリは、Unity Technologiesが提供するゲームエンジン「Unity」を使用して開発されています。
-Unityの仕様により、アプリの動作に関する匿名の技術情報（クラッシュ情報、端末の機種、OSのバージョンなど）がUnity Technologiesに送信される場合があります。
-これらの情報に、氏名やメールアドレスなどユーザーを直接特定する情報は含まれません。
+Unityの仕様により、アプリの動作に関する技術情報（クラッシュ情報、端末の機種、OSのバージョンなど）がUnity Technologiesに送信される場合があります。
 Unity Technologiesによる情報の取扱いについては、同社の[プライバシーポリシー](https://unity.com/legal/privacy-policy)をご確認ください。
 
 

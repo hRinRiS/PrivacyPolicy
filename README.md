@@ -27,7 +27,7 @@ hRinRiS（以下、「当開発者」といいます）が提供するスマー�
 
 ## 3. ネットワーク権限・サードパーティSDK・広告について
 
-### ネットワーク通信権限の非要求
+### ネットワーク通信権限
 
 本アプリは、オフラインで遊べるゲームです。以下に記載するUnityによる技術情報の取扱いを除き、本アプリがゲームデータや個人情報をインターネット経由で送信することはありません。
 一部のアプリには、インターネットアクセス権限（INTERNET権限）が含まれています。
@@ -43,7 +43,7 @@ Unityに組み込まれた機能による技術情報の取扱いについては
 当開発者が提供する一部のアプリは、Unity Technologiesが提供するゲームエンジン「Unity」を使用して開発されています。
 Unityの機能により、クラッシュ情報、端末の機種、OSのバージョンなど、アプリの動作に関する技術情報がUnity Technologiesに送信される場合があります。
 Unityが取り扱う情報は、使用するUnityのバージョン、機能、設定によって異なり、IPアドレスやアプリ・端末に関連する識別子などが含まれる場合があります。
-Unity Technologiesによる情報の収集、利用、保存、共有などの取扱いについては、、同社の[プライバシーポリシー](https://unity.com/legal/privacy-policy)をご確認ください。
+Unity Technologiesによる情報の収集、利用、保存、共有などの取扱いについては、同社の[プライバシーポリシー](https://unity.com/legal/privacy-policy)をご確認ください。
 
 
 ## 4. 子どものプライバシー保護
@@ -63,7 +63,7 @@ Unity Technologiesによる情報の収集、利用、保存、共有などの�
 
 **制定日：** 2026年10月2日
 
-**最終改定日：** 2026年11月28日
+**最終改定日：** 2026年11月29日
 
 </details>
 
@@ -142,6 +142,6 @@ Any changes to this Policy will take effect when the updated version is publishe
 
 **Effective Date:** October 2, 2026
 
-**Last Updated:** November 28, 2026
+**Last Updated:** November 29, 2026
 
 </details>

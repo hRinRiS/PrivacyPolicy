@@ -46,12 +46,7 @@ Unityが取り扱う情報は、使用するUnityのバージョン、機能、�
 Unity Technologiesによる情報の収集、利用、保存、共有などの取扱いについては、同社の[プライバシーポリシー](https://unity.com/legal/privacy-policy)をご確認ください。
 
 
-## 4. 子どものプライバシー保護
-本アプリは、子どもを含むすべてのユーザーのプライバシー保護に配慮して設計されています。
-本ポリシー第1条から第3条に記載する情報の取扱いは、子どものユーザーにも適用されます。
-
-
-## 5. プライバシーポリシーの変更
+## 4. プライバシーポリシーの変更
 本ポリシーの内容は、法令の変更やアプリのアップデートなどに伴い、変更される場合があります。
 変更後のプライバシーポリシーは、本ページに掲載された時点から適用されるものとします。
 
@@ -122,13 +117,9 @@ The information processed by Unity varies depending on the Unity version, featur
 
 For information about Unity Technologies’ collection, use, storage, sharing, and other processing of information, please refer to its [Privacy Policy](https://unity.com/legal/privacy-policy).
 
-## 4. Children's Privacy
 
-The Apps are designed with consideration for the privacy of all users, including children.
 
-The information practices described in Sections 1–3 of this Policy also apply to children who use the Apps.
-
-## 5. Changes to This Privacy Policy
+## 4. Changes to This Privacy Policy
 
 This Policy may be updated due to changes in applicable laws, app updates, or other circumstances.
 
